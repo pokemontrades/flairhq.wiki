@@ -2,7 +2,7 @@ I think I'll throw down some ideal workflows that I think would be good.
 
 # Normal User
 
-#Add trade
+## Add trade
 * Log into site using reddit credentials (possibly using reddit site itself so we don't have to deal with ssl)
 * Be shown list of subreddits on subscribe list
 * Click on subreddit
@@ -12,7 +12,7 @@ I think I'll throw down some ideal workflows that I think would be good.
  * If all correct, be shown list of trades
  * If incorrect, be given a correct error message (not a permalink, not a user etc)
 
-#Flair application
+## Flair application
 * Log into site using reddit credentials
 * Be shown list of subreddits on subscribe list
 * Click on subreddit
@@ -24,7 +24,7 @@ I think I'll throw down some ideal workflows that I think would be good.
 
 # Administrator
 
-#Flair approval
+## Flair approval
 * Log into site using reddit credentials
 * Be shown list of subreddits on subscribe list
 * Click on subreddit
