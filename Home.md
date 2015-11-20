@@ -1,1 +1,1 @@
-Welcome to the reddit-flair-apps wiki!
+Welcome to the FlairHQ wiki!
